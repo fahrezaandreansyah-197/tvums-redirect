@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Dashboard Sentimen TV UMS</title>
+    <script>
+      window.location.replace("https://cloudwatch.amazonaws.com/dashboard.html?dashboard=tvums-sentimen&context=eyJSIjoidXMtZWFzdC0xIiwiRCI6ImN3LWRiLTU0MTg5MTE3NzUxOCIsIlUiOiJ1cy1lYXN0LTFfYnNMYmNQRVFzIiwiQyI6IjU0OThsbjM1ZTFvdXJ1NjZic2l0MmdqZHQ2IiwiSSI6InVzLWVhc3QtMTpkZWNhMWQ4ZS04YzlkLTRjMjUtOGYxNi0zNDY3Y2MzNzhlZDIiLCJPIjoiYXJuOmF3czppYW06OjU0MTg5MTE3NzUxODpyb2xlL3NlcnZpY2Utcm9sZS9DV0RCU2hhcmluZy1QdWJsaWNSZWFkT25seUFjY2Vzcy1BUTRHVDlSUyIsIk0iOiJQdWJsaWMifQ==&start=PT3H&end=null");
+    </script>
+  </head>
+  <body>Mengalihkan ke CloudWatch Dashboard...</body>
+</html>
